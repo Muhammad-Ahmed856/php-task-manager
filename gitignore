@@ -1,0 +1,48 @@
+# =====================
+# Security - One-Time Scripts
+# =====================
+reset_admin_password.php
+
+# =====================
+# PHP & Server
+# =====================
+*.log
+*.cache
+error_log
+.htaccess.bak
+
+# =====================
+# XAMPP / Local Environment
+# =====================
+/phpmyadmin/
+/xampp/
+
+# =====================
+# OS Files
+# =====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# =====================
+# Environment Files
+# =====================
+.env
+.env.local
+.env.production
+
+# =====================
+# Uploads / User Data
+# =====================
+uploads/
+/tmp/
